@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Two Sum",
+    "content": "Use hashmap to store visited numbers and check complement in O(n)."
+  },
+  {
+    "title": "Binary Search",
+    "content": "Binary search works on sorted arrays and has O(log n) complexity."
+  },
+  {
+    "title": "Kadane Algorithm",
+    "content": "Kadane algorithm finds maximum subarray sum using dynamic programming."
+  },
+  {
+    "title": "Merge Sort",
+    "content": "Merge sort uses divide and conquer with O(n log n) complexity."
+  }
+]
